@@ -1,0 +1,28 @@
+body {
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+  margin: 30px;
+}
+ul {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.jmeter {
+  font-weight: bold;
+  color: #4e13e2;
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #4e13e2;
+  text-decoration: underline;
+}

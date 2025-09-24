@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jmeter notes</title>
+  <link rel="stylesheet" href="Cssjmeternotes.css"> <!-- Link to CSS file -->
+
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1 class="jmeter">Jmeter Notes</h1>
+
+      <ul>
+        <li>Jmeter is an open-source tool designed for load testing and performance measurement.</li>
+        <li>It is widely used for testing web applications, databases, and other services.</li>
+        <li>Jmeter port should be configured properly to avoid conflicts with other applications.</li>
+        <li> jmeter port should be 8888 and localhost </li>
+      </ul>
+
+      <h3>Introduction / setup</h3>
+      <p> during settting up the - Non test-element : add the unwanted urls in the exclude list to get only required
+        steps to record </p>
+    </header>
+
+    <h3>Thread group</h3>
+    <ul>
+      <li>Thread nothing but the users</li>
+      <li>A Thread Group defines a pool of users that will execute a particular test case against the server.</li>
+      <li>It allows you to set the number of users, ramp-up period, and loop count.</li>
+      <li>Thread Groups can be configured to run in parallel or sequentially.</li>
+    </ul>
+
+    <h3>3 most used listeners in JMeter are:</h3>
+    <ul>
+      <li>View Results Tree - Tells you about the if all the Test is successful or not </li>
+      <li>Summary Report</li>
+      <li>Aggregate Report</li>
+      <li>Graph Results</li>
+    </ul>
+    <div>
+      <h3>Samplers</h3>
+      <ul>
+        <li>Samplers are used to send requests to the server and receive responses.</li>
+        <li>Common samplers include HTTP Request, FTP Request, JDBC Request, and SOAP/XML-RPC Request.</li>
+        <li>Each sampler can be configured with specific parameters such as URL, method, headers, and body data.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Cookie Manager</h3>
+      <h4> HTTP Cookie Manager</h4>
+      <ul>
+        <li>Cookie Manager is used to manage cookies in JMeter.</li>
+        <li>It allows you to add, modify, and delete cookies for your test requests.</li>
+        <li>Commonly used to simulate user sessions and maintain state between requests.</li>
+      </ul>
+      <p>Cookie Manager is essential for testing applications that rely on cookies for session management.</p>
+      <p>It helps simulate a real user's browsing experience by maintaining session state.</p>
+      <p> Cookie Manager is usually used in login flows & session storage.</p>
+    </div>
+
+
+    <div>
+      <h3>Assertions</h3>
+      <ul>
+        <li>Assertions are used to validate the response received from the server.</li>
+        <li>They help ensure that the application behaves as expected under different conditions.</li>
+        <li>Common types of assertions include Response Code, Response Message, and Duration.</li>
+      </ul>
+
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
